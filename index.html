@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PROPER Fried Chicken — Kriuknya Bikin Balik Lagi</title>
+  <meta name="description" content="Hisana Fried Chicken, ayam crispy lokal Indonesia dengan rasa yang bikin nagih. Temukan menu, promo, dan outlet Hisana terdekat.">
+  
+  <!-- Favicon / Meta -->
+  <meta name="theme-color" content="#D71920">
+  <meta property="og:title" content="Hisana Fried Chicken — Kriuknya Bikin Balik Lagi">
+  <meta property="og:description" content="Ayam goreng crispy lokal asli Indonesia dengan rasa lezat, halal, dan harga terjangkau. Memiliki lebih dari 630 outlet di berbagai daerah.">
+  
+  <!-- Google Fonts: Plus Jakarta Sans (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+  
+  <!-- Google Material Symbols -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+  
+  <!-- Tailwind CSS CDN with custom config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'h-red': '#D71920',
+            'h-dark': '#171717',
+            'h-cream': '#FFF8EE',
+            'h-yellow': '#FFC72C',
+            'h-gray': '#F5F5F5',
+          },
+          fontFamily: {
+            heading: ['Plus Jakarta Sans', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          scale: {
+            '108': '1.08',
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Custom Animations CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Lottie Player Web Component -->
+  <script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs" type="module"></script>
+</head>
+<body class="bg-h-cream text-h-dark font-body antialiased selection:bg-h-red selection:text-white">
+
+  <!-- ==================== 1. STICKY NAVBAR ==================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between">
+        
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-11 h-11 bg-h-red rounded-2xl flex items-center justify-center text-white font-heading font-black text-2xl shadow-md group-hover:scale-105 transition-transform duration-200">
+            PD
+          </div>
+          <div class="flex flex-col">
+            <span class="font-heading font-black text-2xl tracking-tight text-h-dark group-hover:text-h-red transition-colors leading-none">PROPER</span>
+            <span class="text-[10px] font-bold tracking-widest text-h-red uppercase">FRIED CHICKEN</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#hero" class="text-sm font-bold text-h-dark hover:text-h-red transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-h-red hover:after:w-full after:transition-all">Beranda</a>
+          <a href="#bestseller" class="text-sm font-bold text-h-dark hover:text-h-red transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-h-red hover:after:w-full after:transition-all">Favorit</a>
+          <a href="#story" class="text-sm font-bold text-h-dark hover:text-h-red transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-h-red hover:after:w-full after:transition-all">Tentang Kami</a>
+          <a href="#menu" class="text-sm font-bold text-h-dark hover:text-h-red transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-h-red hover:after:w-full after:transition-all">Menu</a>
+          <a href="#promo" class="text-sm font-bold text-h-dark hover:text-h-red transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-h-red hover:after:w-full after:transition-all">Promo</a>
+          <a href="#franchise" class="text-sm font-bold text-h-dark hover:text-h-red transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-h-red hover:after:w-full after:transition-all">Franchise</a>
+        </nav>
+
+        <!-- Navbar CTA -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="#outlet" class="px-5 py-2.5 bg-h-red hover:bg-red-700 text-white font-extrabold text-sm rounded-full transition-all duration-200 transform hover:scale-105 shadow-md shadow-red-200 flex items-center gap-1.5 group-hover-arrow">
+            <span class="material-symbols-outlined text-lg">location_on</span>
+            <span>Cari Outlet</span>
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" aria-label="Buka Menu Navigasi" class="md:hidden w-10 h-10 rounded-xl bg-white shadow-sm flex items-center justify-center text-h-dark hover:text-h-red focus:outline-none">
+          <span class="material-symbols-outlined text-2xl">menu</span>
+        </button>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-menu-overlay" class="fixed inset-0 bg-black/50 z-50 opacity-0 pointer-events-none transition-opacity duration-300"></div>
+  <div id="mobile-menu-drawer" class="fixed top-0 right-0 bottom-0 w-4/5 max-w-sm bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 p-6 flex flex-col justify-between">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-gray-100 mb-6">
+        <div class="flex items-center gap-2">
+          <div class="w-9 h-9 bg-h-red rounded-xl flex items-center justify-center text-white font-heading font-black text-xl">PD</div>
+          <span class="font-heading font-black text-xl text-h-dark">PROPER</span>
+        </div>
+        <button id="mobile-menu-close" aria-label="Tutup Menu Navigasi" class="w-9 h-9 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:text-h-red">
+          <span class="material-symbols-outlined text-xl">close</span>
+        </button>
+      </div>
+
+      <nav class="flex flex-col gap-4">
+        <a href="#hero" class="mobile-nav-link text-base font-bold text-h-dark hover:text-h-red py-2 px-3 rounded-xl hover:bg-h-cream flex items-center justify-between">
+          <span>Beranda</span>
+          <span class="material-symbols-outlined text-sm">chevron_right</span>
+        </a>
+        <a href="#bestseller" class="mobile-nav-link text-base font-bold text-h-dark hover:text-h-red py-2 px-3 rounded-xl hover:bg-h-cream flex items-center justify-between">
+          <span>Yang Lagi Favorit</span>
+          <span class="material-symbols-outlined text-sm">chevron_right</span>
+        </a>
+        <a href="#story" class="mobile-nav-link text-base font-bold text-h-dark hover:text-h-red py-2 px-3 rounded-xl hover:bg-h-cream flex items-center justify-between">
+          <span>Tentang Kami</span>
+          <span class="material-symbols-outlined text-sm">chevron_right</span>
+        </a>
+        <a href="#menu" class="mobile-nav-link text-base font-bold text-h-dark hover:text-h-red py-2 px-3 rounded-xl hover:bg-h-cream flex items-center justify-between">
+          <span>Menu PROPER</span>
+          <span class="material-symbols-outlined text-sm">chevron_right</span>
+        </a>
+        <a href="#promo" class="mobile-nav-link text-base font-bold text-h-dark hover:text-h-red py-2 px-3 rounded-xl hover:bg-h-cream flex items-center justify-between">
+          <span>Promo Spesial</span>
+          <span class="material-symbols-outlined text-sm">chevron_right</span>
+        </a>
+        <a href="#franchise" class="mobile-nav-link text-base font-bold text-h-dark hover:text-h-red py-2 px-3 rounded-xl hover:bg-h-cream flex items-center justify-between">
+          <span>Peluang Franchise</span>
+          <span class="material-symbols-outlined text-sm">chevron_right</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="pt-6 border-t border-gray-100">
+      <a href="#outlet" class="mobile-nav-link w-full py-3 bg-h-red text-white font-extrabold rounded-2xl text-center flex items-center justify-center gap-2 shadow-md">
+        <span class="material-symbols-outlined">location_on</span>
+        <span>Cari Outlet Terdekat</span>
+      </a>
+      <p class="text-center text-xs text-gray-400 mt-4">© 2026 PROPER Fried Chicken</p>
+    </div>
+  </div>
+
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section id="hero" class="relative min-h-[90vh] pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden flex items-center">
+    
+    <!-- Background subtle circles & decorative shapes -->
+    <div class="absolute top-1/4 left-5 w-72 h-72 bg-orange-200/40 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+    <div class="absolute bottom-10 right-10 w-96 h-96 bg-red-200/30 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        
+        <!-- Left Hero Text Content -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left reveal-init">
+          
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-100 text-h-red font-extrabold text-xs tracking-wide uppercase shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-h-red animate-ping"></span>
+            <span>100% Halal & Asli Indonesia</span>
+          </div>
+
+          <h1 class="font-heading font-black text-4xl sm:text-6xl lg:text-7xl xl:text-8xl tracking-tight text-h-dark leading-[1.05]">
+            KRIUKNYA<br>
+            <span class="text-h-red inline-block transform -rotate-1 hover:rotate-0 transition-transform">BIKIN BALIK LAGI.</span>
+          </h1>
+
+          <p class="text-gray-600 text-base sm:text-xl max-w-xl mx-auto lg:mx-0 font-normal leading-relaxed">
+            Nikmati ayam crispy gurih berkualitas dengan rasa rempah khas asli Indonesia yang selalu bikin nagih di setiap gigitan.
+          </p>
+
+          <!-- Hero CTAs -->
+          <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="#menu" class="w-full sm:w-auto px-8 py-4 bg-h-red hover:bg-red-700 text-white font-black text-base rounded-full shadow-lg shadow-red-200 transition-all transform hover:-translate-y-1 flex items-center justify-center gap-2 group-hover-arrow">
+              <span>Lihat Menu</span>
+              <span class="material-symbols-outlined text-xl">restaurant</span>
+            </a>
+            <a href="#outlet" class="w-full sm:w-auto px-8 py-4 bg-h-yellow hover:bg-amber-400 text-h-dark font-black text-base rounded-full shadow-md transition-all transform hover:-translate-y-1 flex items-center justify-center gap-2">
+              <span class="material-symbols-outlined text-xl">storefront</span>
+              <span>Cari Outlet</span>
+            </a>
+          </div>
+
+          <!-- Quick Badges -->
+          <div class="pt-6 flex items-center justify-center lg:justify-start gap-6 text-xs text-gray-500 font-bold border-t border-orange-200/60 max-w-lg">
+            <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-h-red">verified</span> 630+ Outlet</span>
+            <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-h-red">verified_user</span> Sertifikat Halal</span>
+            <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-h-red">sell</span> Harga Terjangkau</span>
+          </div>
+
+        </div>
+
+        <!-- Right Hero Visual Showcase -->
+        <div class="lg:col-span-5 relative flex justify-center items-center">
+          
+          <!-- Decorative Yellow Backdrop Badge -->
+          <div class="absolute w-[300px] h-[300px] sm:w-[420px] sm:h-[420px] bg-h-yellow rounded-full -z-10 transform rotate-6 scale-95 opacity-90 shadow-2xl"></div>
+          
+          <!-- Floating Food Elements (Crumbs, Chili, Fries, Stars) -->
+          <div class="absolute -top-6 -left-4 bg-white p-3 rounded-2xl shadow-xl flex items-center gap-2 animate-float-1 z-20">
+            <span class="text-2xl">🍗</span>
+            <div>
+              <p class="text-[10px] text-gray-400 font-bold uppercase">Tekstur</p>
+              <p class="font-heading font-black text-xs text-h-red">Extra Crispy!</p>
+            </div>
+          </div>
+
+          <div class="absolute bottom-4 -left-6 bg-h-dark text-white p-3.5 rounded-2xl shadow-xl flex items-center gap-2 animate-float-2 z-20">
+            <span class="text-2xl">🌶️</span>
+            <div>
+              <p class="text-[10px] text-gray-300 font-bold uppercase">Rasa Rempah</p>
+              <p class="font-heading font-black text-xs text-h-yellow">Asli Indonesia</p>
+            </div>
+          </div>
+
+          <div class="absolute -bottom-2 -right-4 bg-white p-3 rounded-2xl shadow-xl flex items-center gap-2 animate-float-3 z-20">
+            <span class="text-2xl">⭐</span>
+            <div>
+              <p class="text-[10px] text-gray-400 font-bold uppercase">Rating</p>
+              <p class="font-heading font-black text-xs text-h-dark">4.9 / 5.0 Pelanggan</p>
+            </div>
+          </div>
+
+          <!-- Main Hero Product Image -->
+          <div class="relative z-10 p-4 transform hover:scale-105 transition-transform duration-500">
+            <img src="assets/images/hero_chicken.png" alt="Bucket Ayam Crispy Hisana Fried Chicken" class="w-full max-w-md mx-auto drop-shadow-2xl rounded-3xl object-cover">
+          </div>
+
+          <!-- Lottie Animation Supporting Accent -->
+          <div class="absolute -top-10 -right-10 w-24 h-24 pointer-events-none opacity-80">
+            <dotlottie-player src="https://assets2.lottiefiles.com/packages/lf20_j1adxtyb.json" background="transparent" speed="1" loop autoplay></dotlottie-player>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== 3. INFINITE MARQUEE TICKER ==================== -->
+  <div class="bg-h-red text-white py-4 overflow-hidden border-y-4 border-h-yellow shadow-inner">
+    <div class="animate-marquee whitespace-nowrap flex items-center gap-8 font-heading font-black text-lg sm:text-xl tracking-wider uppercase">
+      <span>CRISPY BANGET</span>
+      <span class="text-h-yellow">•</span>
+      <span>100% HALAL MUI</span>
+      <span class="text-h-yellow">•</span>
+      <span>630+ OUTLET DI INDONESIA</span>
+      <span class="text-h-yellow">•</span>
+      <span>HARGA TERJANGKAU</span>
+      <span class="text-h-yellow">•</span>
+      <span>KRIUKNYA BIKIN BALIK LAGI</span>
+      <span class="text-h-yellow">•</span>
+      <span>AYAM GORENG ASLI INDONESIA</span>
+      <span class="text-h-yellow">•</span>
+      <span>CRISPY BANGET</span>
+      <span class="text-h-yellow">•</span>
+      <span>100% HALAL MUI</span>
+      <span class="text-h-yellow">•</span>
+      <span>630+ OUTLET DI INDONESIA</span>
+      <span class="text-h-yellow">•</span>
+      <span>HARGA TERJANGKAU</span>
+      <span class="text-h-yellow">•</span>
+      <span>KRIUKNYA BIKIN BALIK LAGI</span>
+      <span class="text-h-yellow">•</span>
+    </div>
+  </div>
+
+
+  <!-- ==================== 4. BEST SELLER SECTION ==================== -->
+  <section id="bestseller" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal-init">
+        <span class="text-h-red font-extrabold text-xs uppercase tracking-widest bg-red-50 px-4 py-1.5 rounded-full inline-block mb-3">
+          Favorit Pelanggan
+        </span>
+        <h2 class="font-heading font-black text-3xl sm:text-5xl text-h-dark tracking-tight">
+          YANG LAGI FAVORIT.
+        </h2>
+        <p class="text-gray-500 text-base mt-3">
+          Menu andalan PROPER yang paling banyak diburu dan bikin susah move on!
+        </p>
+      </div>
+
+      <!-- 4 Favorite Cards Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 reveal-stagger">
+        
+        <!-- Card 1 -->
+        <div class="bg-h-cream rounded-3xl p-6 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-orange-100 flex flex-col justify-between group">
+          <div>
+            <div class="relative overflow-hidden rounded-2xl bg-white mb-5 h-52 flex items-center justify-center">
+              <span class="absolute top-3 left-3 bg-h-red text-white text-xs font-black px-3 py-1 rounded-full shadow">BEST SELLER</span>
+              <img src="assets/images/hero_chicken.png" alt="Crispy Bucket Combo" class="w-full h-full object-cover group-hover:scale-108 transition-transform duration-500">
+            </div>
+            <h3 class="font-heading font-extrabold text-xl text-h-dark mb-1 group-hover:text-h-red transition-colors">Crispy Bucket 5 Pcs</h3>
+            <p class="text-gray-500 text-xs leading-relaxed mb-4">5 potong ayam crispy PROPER renyah gurih bumbu rempah pilihan.</p>
+          </div>
+          <div class="pt-4 border-t border-orange-200/50 flex items-center justify-between">
+            <span class="font-heading font-black text-xl text-h-red">Rp 68.000</span>
+            <button onclick="openMenuDetailModal(1)" class="px-4 py-2 bg-h-red text-white text-xs font-extrabold rounded-full hover:bg-red-700 transition">Detail</button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-h-cream rounded-3xl p-6 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-orange-100 flex flex-col justify-between group">
+          <div>
+            <div class="relative overflow-hidden rounded-2xl bg-white mb-5 h-52 flex items-center justify-center">
+              <span class="absolute top-3 left-3 bg-h-yellow text-h-dark text-xs font-black px-3 py-1 rounded-full shadow">PAKET HEMAT</span>
+              <img src="assets/images/crispy_combo.png" alt="Paket Hemat Dada Nasi" class="w-full h-full object-cover group-hover:scale-108 transition-transform duration-500">
+            </div>
+            <h3 class="font-heading font-extrabold text-xl text-h-dark mb-1 group-hover:text-h-red transition-colors">Paket Dada + Nasi</h3>
+            <p class="text-gray-500 text-xs leading-relaxed mb-4">1 Potong Ayam Dada Crispy + Nasi Hangat + Sambal khas PROPER.</p>
+          </div>
+          <div class="pt-4 border-t border-orange-200/50 flex items-center justify-between">
+            <span class="font-heading font-black text-xl text-h-red">Rp 22.000</span>
+            <button onclick="openMenuDetailModal(2)" class="px-4 py-2 bg-h-red text-white text-xs font-extrabold rounded-full hover:bg-red-700 transition">Detail</button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-h-cream rounded-3xl p-6 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-orange-100 flex flex-col justify-between group">
+          <div>
+            <div class="relative overflow-hidden rounded-2xl bg-white mb-5 h-52 flex items-center justify-center">
+              <span class="absolute top-3 left-3 bg-red-600 text-white text-xs font-black px-3 py-1 rounded-full shadow">MUST TRY</span>
+              <img src="assets/images/crispy_burger.png" alt="Hisana Crispy Burger" class="w-full h-full object-cover group-hover:scale-108 transition-transform duration-500">
+            </div>
+            <h3 class="font-heading font-extrabold text-xl text-h-dark mb-1 group-hover:text-h-red transition-colors">PROPER Crispy Burger</h3>
+            <p class="text-gray-500 text-xs leading-relaxed mb-4">Fillet ayam crispy tebal dalam roti wijen empuk dengan saus mayo keju.</p>
+          </div>
+          <div class="pt-4 border-t border-orange-200/50 flex items-center justify-between">
+            <span class="font-heading font-black text-xl text-h-red">Rp 18.500</span>
+            <button onclick="openMenuDetailModal(3)" class="px-4 py-2 bg-h-red text-white text-xs font-extrabold rounded-full hover:bg-red-700 transition">Detail</button>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-h-cream rounded-3xl p-6 shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-orange-100 flex flex-col justify-between group">
+          <div>
+            <div class="relative overflow-hidden rounded-2xl bg-white mb-5 h-52 flex items-center justify-center">
+              <span class="absolute top-3 left-3 bg-amber-500 text-white text-xs font-black px-3 py-1 rounded-full shadow">SPICY HOT</span>
+              <img src="assets/images/spicy_wings.png" alt="Spicy Wings Bucket" class="w-full h-full object-cover group-hover:scale-108 transition-transform duration-500">
+            </div>
+            <h3 class="font-heading font-extrabold text-xl text-h-dark mb-1 group-hover:text-h-red transition-colors">Spicy Wings Bucket</h3>
+            <p class="text-gray-500 text-xs leading-relaxed mb-4">Sayap ayam crispy dengan taburan bumbu pedas membara khas PROPER.</p>
+          </div>
+          <div class="pt-4 border-t border-orange-200/50 flex items-center justify-between">
+            <span class="font-heading font-black text-xl text-h-red">Rp 34.000</span>
+            <button onclick="openMenuDetailModal(4)" class="px-4 py-2 bg-h-red text-white text-xs font-extrabold rounded-full hover:bg-red-700 transition">Detail</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== 5. WHY HISANA SECTION ==================== -->
+  <section class="py-20 bg-h-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal-init">
+        <span class="text-h-red font-extrabold text-xs uppercase tracking-widest bg-red-100 px-4 py-1.5 rounded-full inline-block mb-3">
+          Keunggulan Utama
+        </span>
+        <h2 class="font-heading font-black text-3xl sm:text-5xl text-h-dark tracking-tight">
+          LEBIH DARI SEKADAR AYAM GORENG.
+        </h2>
+        <p class="text-gray-600 text-base mt-3">
+          Komitmen kualitas rasa dan pelayanan ramah keluarga di seluruh Indonesia.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 reveal-stagger">
+        
+        <div class="bg-white p-8 rounded-3xl shadow-sm border border-orange-100 hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+          <div class="w-14 h-14 bg-red-100 rounded-2xl flex items-center justify-center text-h-red mb-6">
+            <span class="material-symbols-outlined text-3xl">restaurant</span>
+          </div>
+          <h3 class="font-heading font-black text-xl text-h-dark mb-2">CRISPY BANGET</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Kriuk khas PROPER yang tahan lama dengan tektur renyah sempurna di luar dan juicy di dalam.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-3xl shadow-sm border border-orange-100 hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+          <div class="w-14 h-14 bg-yellow-100 rounded-2xl flex items-center justify-center text-amber-700 mb-6">
+            <span class="material-symbols-outlined text-3xl">local_fire_department</span>
+          </div>
+          <h3 class="font-heading font-black text-xl text-h-dark mb-2">PENUH RASA</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Dibuat dengan racikan bumbu rempah alami yang cocok untuk lidah keluarga Indonesia.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-3xl shadow-sm border border-orange-100 hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+          <div class="w-14 h-14 bg-red-100 rounded-2xl flex items-center justify-center text-h-red mb-6">
+            <span class="material-symbols-outlined text-3xl">verified</span>
+          </div>
+          <h3 class="font-heading font-black text-xl text-h-dark mb-2">ASLI INDONESIA</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Brand lokal asli Indonesia yang tumbuh bersama masyarakat sejak tahun 2005.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-3xl shadow-sm border border-orange-100 hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+          <div class="w-14 h-14 bg-yellow-100 rounded-2xl flex items-center justify-center text-amber-700 mb-6">
+            <span class="material-symbols-outlined text-3xl">storefront</span>
+          </div>
+          <h3 class="font-heading font-black text-xl text-h-dark mb-2">MUDAH DITEMUKAN</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Lebih dari 630 outlet yang tersebar luas di berbagai kota dan provinsi di Indonesia.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==================== 6. BRAND STORY TIMELINE SECTION ==================== -->
+  <section id="story" class="py-24 bg-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal-init">
+        <span class="text-h-red font-extrabold text-xs uppercase tracking-widest bg-red-50 px-4 py-1.5 rounded-full inline-block mb-3">
+          Perjalanan Perusahaan
+        </span>
+        <h2 class="font-heading font-black text-3xl sm:text-5xl text-h-dark tracking-tight">
+          DARI LANGKAH KECIL, JADI BESAR.
+        </h2>
+        <p class="text-gray-500 text-base mt-3">
+          Simak cerita perkembangan PROPER dari gerobak sederhana menjadi jaringan restoran nasional.
+        </p>
+      </div>
+
+      <!-- Interactive Step Selector Timeline Bar -->
+      <div class="relative max-w-3xl mx-auto mb-14">
+        <!-- Connecting Line Background -->
+        <div class="absolute top-1/2 left-0 right-0 h-1 bg-gray-200 transform -translate-y-1/2 z-0 rounded-full"></div>
+        <div id="timeline-progress" class="absolute top-1/2 left-0 h-1 bg-h-red transform -translate-y-1/2 z-0 rounded-full transition-all duration-500" style="width: 0%;"></div>
+
+        <!-- Nodes -->
+        <div class="relative z-10 flex justify-between items-center">
+          <button class="timeline-node-btn w-12 h-12 rounded-full border-4 border-h-red bg-h-red text-white font-heading font-extrabold text-sm focus:outline-none transition-all duration-300" aria-label="Milestone 2005">
+            05
+          </button>
+          <button class="timeline-node-btn w-12 h-12 rounded-full border-4 border-gray-300 bg-white text-gray-500 font-heading font-extrabold text-sm focus:outline-none transition-all duration-300" aria-label="Milestone 2010">
+            10
+          </button>
+          <button class="timeline-node-btn w-12 h-12 rounded-full border-4 border-gray-300 bg-white text-gray-500 font-heading font-extrabold text-sm focus:outline-none transition-all duration-300" aria-label="Milestone 2020">
+            20
+          </button>
+          <button class="timeline-node-btn w-12 h-12 rounded-full border-4 border-gray-300 bg-white text-gray-500 font-heading font-extrabold text-sm focus:outline-none transition-all duration-300" aria-label="Milestone Sekarang">
+            NOW
+          </button>
+        </div>
+      </div>
+
+      <!-- Milestone Content Box Container -->
+      <div id="timeline-content-box" class="bg-h-cream rounded-3xl p-8 lg:p-12 border border-orange-100 shadow-sm max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+        
+        <div class="md:col-span-7 space-y-4">
+          <div class="flex items-center gap-3">
+            <span id="timeline-year-title" class="font-heading font-black text-4xl text-h-red">2005</span>
+            <span id="timeline-step-highlight" class="bg-h-yellow text-h-dark text-xs font-extrabold px-3 py-1 rounded-full">1 Gerobak Pertama</span>
+          </div>
+          <h3 id="timeline-step-title" class="font-heading font-black text-2xl text-h-dark">Awal Perjalanan Kaki Lima</h3>
+          <p id="timeline-step-desc" class="text-gray-600 text-sm leading-relaxed">
+            PROPER didirikan pertama kali berkonsep gerobak sederhana di Jakarta. Misi utama: menghadirkan ayam crispy Halal, lezat, dan terjangkau untuk seluruh masyarakat.
+          </p>
+        </div>
+
+        <div class="md:col-span-5">
+          <div class="rounded-2xl overflow-hidden shadow-md h-56 bg-white">
+            <img id="timeline-step-image" src="assets/images/crispy_combo.png" alt="Milestone Hisana" class="w-full h-full object-cover">
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==================== 7. STATISTICS SECTION ==================== -->
+  <section id="stats-section" class="bg-h-red text-white py-16 relative overflow-hidden">
+    <div class="absolute -right-10 -bottom-10 opacity-10 pointer-events-none">
+      <span class="material-symbols-outlined text-[240px]">restaurant</span>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        
+        <div class="p-4">
+          <span class="font-heading font-black text-4xl sm:text-6xl text-h-yellow block mb-2" data-counter-target="630" data-counter-suffix="+">0+</span>
+          <span class="font-heading font-extrabold text-sm sm:text-base tracking-wider uppercase text-white/90">OUTLET INTERNASIONAL & LOKAL</span>
+        </div>
+
+        <div class="p-4">
+          <span class="font-heading font-black text-4xl sm:text-6xl text-h-yellow block mb-2" data-counter-target="20" data-counter-suffix="+">0+</span>
+          <span class="font-heading font-extrabold text-sm sm:text-base tracking-wider uppercase text-white/90">TAHUN PENGALAMAN</span>
+        </div>
+
+        <div class="p-4">
+          <span class="font-heading font-black text-4xl sm:text-6xl text-h-yellow block mb-2" data-counter-target="15" data-counter-suffix="+">0+</span>
+          <span class="font-heading font-extrabold text-sm sm:text-base tracking-wider uppercase text-white/90">PROVINSI DI INDONESIA</span>
+        </div>
+
+        <div class="p-4">
+          <span class="font-heading font-black text-4xl sm:text-6xl text-h-yellow block mb-2" data-counter-target="10" data-counter-suffix="M+">0M+</span>
+          <span class="font-heading font-extrabold text-sm sm:text-base tracking-wider uppercase text-white/90">PORSI TERJUAL KAN</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== 8. MENU SECTION ==================== -->
+  <section id="menu" class="py-24 bg-h-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 reveal-init">
+        <div>
+          <span class="text-h-red font-extrabold text-xs uppercase tracking-widest bg-red-100 px-4 py-1.5 rounded-full inline-block mb-3">
+            Pilihan Lengkap
+          </span>
+          <h2 class="font-heading font-black text-3xl sm:text-5xl text-h-dark tracking-tight">
+            MENU BUAT SETIAP MOMEN.
+          </h2>
+        </div>
+
+        <!-- Menu Search Input -->
+        <div class="relative w-full md:w-72">
+          <input id="menu-search-input" type="text" placeholder="Cari menu favorit..." class="w-full pl-10 pr-4 py-3 rounded-full bg-white border border-orange-200 text-sm focus:outline-none focus:ring-2 focus:ring-h-red shadow-sm">
+          <span class="material-symbols-outlined absolute left-3.5 top-3 text-gray-400 text-lg">search</span>
+        </div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-4 mb-10 no-scrollbar">
+        <button data-category="semua" class="menu-tab-btn px-6 py-2.5 rounded-full font-bold text-sm bg-h-red text-white shadow-md shrink-0 transition">Semua</button>
+        <button data-category="ayam" class="menu-tab-btn px-6 py-2.5 rounded-full font-bold text-sm bg-white text-h-dark hover:bg-orange-50 shrink-0 transition">Ayam Crispy</button>
+        <button data-category="paket" class="menu-tab-btn px-6 py-2.5 rounded-full font-bold text-sm bg-white text-h-dark hover:bg-orange-50 shrink-0 transition">Paket Hemat</button>
+        <button data-category="burger" class="menu-tab-btn px-6 py-2.5 rounded-full font-bold text-sm bg-white text-h-dark hover:bg-orange-50 shrink-0 transition">Burger & Roll</button>
+        <button data-category="snack" class="menu-tab-btn px-6 py-2.5 rounded-full font-bold text-sm bg-white text-h-dark hover:bg-orange-50 shrink-0 transition">Snack & Sides</button>
+        <button data-category="minuman" class="menu-tab-btn px-6 py-2.5 rounded-full font-bold text-sm bg-white text-h-dark hover:bg-orange-50 shrink-0 transition">Minuman Segar</button>
+      </div>
+
+      <!-- Dynamic Product Grid -->
+      <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Rendered dynamically by menu.js -->
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==================== 9. PROMO SECTION ==================== -->
+  <section id="promo" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal-init">
+        <span class="text-h-red font-extrabold text-xs uppercase tracking-widest bg-red-100 px-4 py-1.5 rounded-full inline-block mb-3">
+          Penawaran Terbatas
+        </span>
+        <h2 class="font-heading font-black text-3xl sm:text-5xl text-h-dark tracking-tight">
+          LAGI ADA PROMO!
+        </h2>
+        <p class="text-gray-500 text-base mt-2">Makan enak kenyang bersama teman & keluarga jadi lebih hemat.</p>
+      </div>
+
+      <!-- Promo Cards Carousel Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal-stagger">
+        
+        <div class="bg-gradient-to-br from-red-600 to-h-red rounded-3xl p-8 text-white relative overflow-hidden shadow-lg group hover:scale-[1.02] transition-transform">
+          <span class="bg-h-yellow text-h-dark text-xs font-black px-3 py-1 rounded-full uppercase">Promo Spesial</span>
+          <h3 class="font-heading font-black text-2xl mt-4 mb-2">Paket Super Hemat</h3>
+          <p class="text-white/80 text-sm mb-6">Dapatkan 1 Ayam + Nasi + Es Teh hanya Rp 20.000 setiap hari Senin-Kamis.</p>
+          <a href="#outlet" class="inline-block px-5 py-2.5 bg-white text-h-red font-extrabold rounded-full text-xs hover:bg-h-yellow hover:text-h-dark transition">Klaim di Outlet</a>
+        </div>
+
+        <div class="bg-gradient-to-br from-amber-500 to-h-yellow rounded-3xl p-8 text-h-dark relative overflow-hidden shadow-lg group hover:scale-[1.02] transition-transform">
+          <span class="bg-h-red text-white text-xs font-black px-3 py-1 rounded-full uppercase">Combo Familia</span>
+          <h3 class="font-heading font-black text-2xl mt-4 mb-2">Makan se-Keluarga</h3>
+          <p class="text-h-dark/80 text-sm mb-6">4 Potong Ayam + 4 Nasi + 4 Es Teh cuma Rp 90.000 (Hemat 25%).</p>
+          <a href="#outlet" class="inline-block px-5 py-2.5 bg-h-dark text-white font-extrabold rounded-full text-xs hover:bg-h-red transition">Klaim di Outlet</a>
+        </div>
+
+        <div class="bg-gradient-to-br from-gray-900 to-h-dark rounded-3xl p-8 text-white relative overflow-hidden shadow-lg group hover:scale-[1.02] transition-transform">
+          <span class="bg-red-500 text-white text-xs font-black px-3 py-1 rounded-full uppercase">Rabu Kriuk</span>
+          <h3 class="font-heading font-black text-2xl mt-4 mb-2">Diskon 20% Snack</h3>
+          <p class="text-gray-300 text-sm mb-6">Diskon khusus untuk pemesanan Kulit Crispy & French Fries di outlet PROPER mana saja.</p>
+          <a href="#outlet" class="inline-block px-5 py-2.5 bg-h-yellow text-h-dark font-extrabold rounded-full text-xs hover:bg-white transition">Klaim di Outlet</a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==================== 10. FIND OUTLET SECTION ==================== -->
+  <section id="outlet" class="py-24 bg-h-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="bg-white rounded-3xl p-8 lg:p-12 shadow-xl border border-orange-100 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <div class="lg:col-span-5 space-y-6">
+          <span class="text-h-red font-extrabold text-xs uppercase tracking-widest bg-red-100 px-4 py-1.5 rounded-full inline-block">
+            Lokasi Restoran
+          </span>
+          <h2 class="font-heading font-black text-3xl sm:text-5xl text-h-dark tracking-tight leading-tight">
+            LAPAR SEKARANG?<br>
+            <span class="text-h-red">CARI OUTLET TERDEKAT.</span>
+          </h2>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Temukan lokasi outlet PROPER Fried Chicken terdekat dari posisi Anda untuk pesanan takeaway atau delivery.
+          </p>
+
+          <!-- Search controls -->
+          <div class="space-y-3">
+            <button id="outlet-geo-btn" class="w-full py-3.5 bg-h-yellow hover:bg-amber-400 text-h-dark font-black text-sm rounded-xl transition flex items-center justify-center gap-2 shadow">
+              <span class="material-symbols-outlined">my_location</span>
+              <span>Gunakan Lokasi Saya</span>
+            </button>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <select id="outlet-city-select" class="w-full p-3 rounded-xl border border-gray-200 text-sm font-semibold focus:ring-2 focus:ring-h-red focus:outline-none bg-gray-50">
+                <option value="semua">Semua Kota</option>
+                <option value="Jakarta">Jakarta</option>
+                <option value="Bandung">Bandung</option>
+                <option value="Surabaya">Surabaya</option>
+                <option value="Depok">Depok</option>
+                <option value="Semarang">Semarang</option>
+                <option value="Yogyakarta">Yogyakarta</option>
+                <option value="Medan">Medan</option>
+                <option value="Makassar">Makassar</option>
+              </select>
+
+              <input id="outlet-search-input" type="text" placeholder="Cari nama area..." class="w-full p-3 rounded-xl border border-gray-200 text-sm font-medium focus:ring-2 focus:ring-h-red focus:outline-none bg-gray-50">
+            </div>
+          </div>
+
+          <div id="outlet-status-msg" class="hidden p-3 rounded-xl text-xs font-bold"></div>
+        </div>
+
+        <!-- Outlet Results List -->
+        <div class="lg:col-span-7">
+          <div id="outlet-list-container" class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-h-[460px] overflow-y-auto pr-2">
+            <!-- Outlet cards rendered dynamically via outlet.js -->
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==================== 11. FRANCHISE SECTION ==================== -->
+  <section id="franchise" class="py-24 bg-h-dark text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-7 space-y-6">
+          <span class="bg-h-yellow text-h-dark font-black text-xs uppercase px-4 py-1.5 rounded-full inline-block">
+            Kemitraan Bisnis
+          </span>
+          <h2 class="font-heading font-black text-3xl sm:text-5xl text-white tracking-tight leading-tight">
+            PUNYA MIMPI.<br>
+            PUNYA BISNIS.<br>
+            <span class="text-h-red">PUNYA PROPER.</span>
+          </h2>
+          <p class="text-gray-300 text-base leading-relaxed max-w-xl">
+            Bergabunglah menjadi mitra usaha PROPER Fried Chicken. Dapatkan dukungan sistem operasional berpengalaman, suplai bahan terjamin, dan ROI menarik di jaringan fast food nasional.
+          </p>
+
+          <div class="grid grid-cols-2 gap-4 text-xs font-bold pt-2">
+            <div class="bg-white/10 p-4 rounded-2xl border border-white/10">
+              <span class="text-h-yellow text-lg font-heading font-black block mb-1">BEP Cepat</span>
+              <span class="text-gray-400">Model bisnis teruji dengan estimasi pengembalian modal terstruktur.</span>
+            </div>
+            <div class="bg-white/10 p-4 rounded-2xl border border-white/10">
+              <span class="text-h-yellow text-lg font-heading font-black block mb-1">Support Full</span>
+              <span class="text-gray-400">Pendampingan manajemen, pelatihan staf & pemasaran nasional.</span>
+            </div>
+          </div>
+
+          <div>
+            <button onclick="openFranchiseModal()" class="px-8 py-4 bg-h-red hover:bg-red-700 text-white font-black text-base rounded-full shadow-lg transition transform hover:scale-105 inline-flex items-center gap-2">
+              <span>Pelajari Franchise</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-h-yellow/30 relative group">
+            <img src="assets/images/outlet_storefront.png" alt="Outlet Storefront Hisana Franchise" class="w-full h-80 lg:h-96 object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-6">
+              <div>
+                <p class="text-h-yellow font-heading font-black text-lg">PROPER Outlet Storefront</p>
+                <p class="text-xs text-gray-300">Desain booth & outlet modern khas PROPER Fried Chicken</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== 12. SOCIAL MEDIA SECTION ==================== -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-xl mx-auto mb-12">
+        <span class="text-h-red font-extrabold text-xs uppercase tracking-widest bg-red-50 px-4 py-1.5 rounded-full inline-block mb-3">
+          Instagram Community
+        </span>
+        <h2 class="font-heading font-black text-3xl sm:text-4xl text-h-dark tracking-tight">
+          #PROPERFRIEDCHICKEN
+        </h2>
+        <p class="text-gray-500 text-sm mt-2">Ikuti keseruan & kelezatan PROPER di sosial media official kami.</p>
+      </div>
+
+      <!-- Instagram Photo Grid -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+        
+        <div class="relative rounded-2xl overflow-hidden group h-48 sm:h-56 bg-orange-100">
+          <img src="assets/images/hero_chicken.png" alt="Social Post 1" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-h-dark/60 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center text-white">
+            <span class="font-bold text-xs">❤️ 2,4k Likes</span>
+          </div>
+        </div>
+
+        <div class="relative rounded-2xl overflow-hidden group h-48 sm:h-56 bg-orange-100">
+          <img src="assets/images/crispy_combo.png" alt="Social Post 2" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-h-dark/60 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center text-white">
+            <span class="font-bold text-xs">❤️ 1,8k Likes</span>
+          </div>
+        </div>
+
+        <div class="relative rounded-2xl overflow-hidden group h-48 sm:h-56 bg-orange-100">
+          <img src="assets/images/crispy_burger.png" alt="Social Post 3" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-h-dark/60 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center text-white">
+            <span class="font-bold text-xs">❤️ 3,1k Likes</span>
+          </div>
+        </div>
+
+        <div class="relative rounded-2xl overflow-hidden group h-48 sm:h-56 bg-orange-100">
+          <img src="assets/images/spicy_wings.png" alt="Social Post 4" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-h-dark/60 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center text-white">
+            <span class="font-bold text-xs">❤️ 4,2k Likes</span>
+          </div>
+        </div>
+
+        <div class="relative rounded-2xl overflow-hidden group h-48 sm:h-56 bg-orange-100 col-span-2 sm:col-span-1">
+          <img src="assets/images/outlet_storefront.png" alt="Social Post 5" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-h-dark/60 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center text-white">
+            <span class="font-bold text-xs">❤️ 5,6k Likes</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==================== 13. FOOTER ==================== -->
+  <footer class="bg-h-dark text-white pt-16 pb-12 border-t-4 border-h-red">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+        
+        <!-- Brand Info -->
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-h-red rounded-xl flex items-center justify-center text-white font-heading font-black text-2xl">H</div>
+            <span class="font-heading font-black text-2xl text-white">PROPER</span>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed max-w-sm">
+            Kriuknya bikin balik lagi. Brand ayam goreng crispy lokal terpercaya asli Indonesia sejak tahun 2005 di bawah PT Selahonje Jaya Abadi.
+          </p>
+          <div class="flex items-center gap-2 bg-white/5 p-2 rounded-xl w-max">
+            <span class="text-xs font-bold text-h-yellow">✓ Sertifikasi Halal MUI ID0041000021301021</span>
+          </div>
+        </div>
+
+        <!-- Links Menu -->
+        <div>
+          <h4 class="font-heading font-bold text-base text-white mb-4">Menu PROPER</h4>
+          <ul class="space-y-2.5 text-xs text-gray-400 font-medium">
+            <li><a href="#menu" class="hover:text-h-yellow transition">Ayam Crispy</a></li>
+            <li><a href="#menu" class="hover:text-h-yellow transition">Paket Hemat</a></li>
+            <li><a href="#menu" class="hover:text-h-yellow transition">Crispy Burger</a></li>
+            <li><a href="#menu" class="hover:text-h-yellow transition">Snack & Sides</a></li>
+            <li><a href="#menu" class="hover:text-h-yellow transition">Minuman Segar</a></li>
+          </ul>
+        </div>
+
+        <!-- Links Perusahaan -->
+        <div>
+          <h4 class="font-heading font-bold text-base text-white mb-4">Perusahaan</h4>
+          <ul class="space-y-2.5 text-xs text-gray-400 font-medium">
+            <li><a href="#story" class="hover:text-h-yellow transition">Tentang Kami</a></li>
+            <li><a href="#franchise" class="hover:text-h-yellow transition">Peluang Franchise</a></li>
+            <li><a href="#bestseller" class="hover:text-h-yellow transition">Keunggulan Brand</a></li>
+            <li><a href="#outlet" class="hover:text-h-yellow transition">Jaringan Outlet</a></li>
+          </ul>
+        </div>
+
+        <!-- Links Bantuan & Sosmed -->
+        <div>
+          <h4 class="font-heading font-bold text-base text-white mb-4">Bantuan & Kontak</h4>
+          <ul class="space-y-2.5 text-xs text-gray-400 font-medium mb-6">
+            <li><a href="#outlet" class="hover:text-h-yellow transition">Cari Outlet Terdekat</a></li>
+            <li><span class="text-gray-400">Call Center: 1500-PROPER</span></li>
+            <li><span class="text-gray-400">Email: cs@PROPERchicken.co.id</span></li>
+          </ul>
+
+          <div class="flex items-center gap-3 text-gray-400">
+            <a href="#" aria-label="Instagram Hisana" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-h-red hover:text-white transition">
+              <span class="material-symbols-outlined text-sm">camera_alt</span>
+            </a>
+            <a href="#" aria-label="TikTok Hisana" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-h-red hover:text-white transition">
+              <span class="material-symbols-outlined text-sm">movie</span>
+            </a>
+            <a href="#" aria-label="YouTube Hisana" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-h-red hover:text-white transition">
+              <span class="material-symbols-outlined text-sm">play_circle</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500">
+        <p>© 2026 PT Selahonje Jaya Abadi (PROPER Fried Chicken). All Rights Reserved.</p>
+        <div class="flex items-center gap-6 mt-4 sm:mt-0">
+          <a href="#" class="hover:text-gray-300 transition">Kebijakan Privasi</a>
+          <a href="#" class="hover:text-gray-300 transition">Syarat & Ketentuan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ==================== MODALS ==================== -->
+
+  <!-- Franchise Application Modal -->
+  <div id="franchise-modal" class="modal-container fixed inset-0 z-50 modal-backdrop hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-8 shadow-2xl relative transform transition-all">
+      <button data-close-modal aria-label="Tutup Modal Franchise" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-gray-100 hover:bg-h-red hover:text-white flex items-center justify-center transition">
+        <span class="material-symbols-outlined text-sm">close</span>
+      </button>
+
+      <div class="text-center mb-6">
+        <span class="text-h-red font-extrabold text-xs uppercase bg-red-50 px-3 py-1 rounded-full">Formulir Kemitraan</span>
+        <h3 class="font-heading font-black text-2xl text-h-dark mt-2">Daftar Franchise PROPER</h3>
+        <p class="text-xs text-gray-500 mt-1">Isi formulir singkat ini dan tim kami akan segera menghubungi Anda.</p>
+      </div>
+
+      <div id="franchise-success-alert" class="hidden mb-4 p-3 bg-green-100 text-green-800 text-xs font-bold rounded-xl text-center">
+        ✓ Permohonan berhasil terkirim! Tim PROPER akan menghubungi Anda via WhatsApp/Email.
+      </div>
+
+      <form id="franchise-form" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-gray-700 mb-1">Nama Lengkap</label>
+          <input type="text" required placeholder="Contoh: Budi Santoso" class="w-full p-3 rounded-xl border border-gray-200 text-sm focus:ring-2 focus:ring-h-red focus:outline-none">
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-gray-700 mb-1">Nomor WhatsApp</label>
+            <input type="tel" required placeholder="08123456789" class="w-full p-3 rounded-xl border border-gray-200 text-sm focus:ring-2 focus:ring-h-red focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-gray-700 mb-1">Kota Rencana Outlet</label>
+            <input type="text" required placeholder="Contoh: Bandung" class="w-full p-3 rounded-xl border border-gray-200 text-sm focus:ring-2 focus:ring-h-red focus:outline-none">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-gray-700 mb-1">Catatan / Pertanyaan</label>
+          <textarea rows="3" placeholder="Tuliskan lokasi / kesiapan modal Anda..." class="w-full p-3 rounded-xl border border-gray-200 text-sm focus:ring-2 focus:ring-h-red focus:outline-none"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 bg-h-red hover:bg-red-700 text-white font-extrabold rounded-xl shadow-md transition">
+          Kirim Permohonan Franchise
+        </button>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- Product Menu Quick View Modal -->
+  <div id="menu-detail-modal" class="modal-container fixed inset-0 z-50 modal-backdrop hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative transform transition-all">
+      <button onclick="closeMenuDetailModal()" aria-label="Tutup Modal Detail Menu" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-gray-100 hover:bg-h-red hover:text-white flex items-center justify-center transition z-10">
+        <span class="material-symbols-outlined text-sm">close</span>
+      </button>
+      <div id="menu-detail-content">
+        <!-- Rendered dynamically by js/menu.js -->
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Floating Back To Top Button -->
+  <button id="back-to-top" aria-label="Kembali ke atas halaman" class="fixed bottom-6 right-6 w-12 h-12 rounded-full bg-h-red text-white shadow-xl flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:bg-red-700 z-40">
+    <span class="material-symbols-outlined text-2xl">arrow_upward</span>
+  </button>
+
+
+  <!-- JavaScript Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/counter.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/outlet.js"></script>
+
+</body>
+</html>
